@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:marketi_app/core/widgets/primary_button_widgets.dart';
 import '../../model/onboarding_model.dart';
 
 class OnboardingPage extends StatelessWidget {
@@ -43,19 +44,7 @@ class OnboardingPage extends StatelessWidget {
             textAlign: TextAlign.center,
           ),
           SizedBox(height: 50.h),
-          ElevatedButton(
-            style: ElevatedButton.styleFrom(
-              minimumSize: Size(double.infinity, 50.h),
-              shape: RoundedRectangleBorder(
-                borderRadius: BorderRadius.circular(10.r),
-              ),
-            ),
-            onPressed: onButtonPressed,
-            child: Text(
-              model.buttonText,
-              style: TextStyle(fontSize: 16.sp),
-            ),
-          ),
+          PrimaryButtonWidgets(buttonText: model.buttonText,onPressed: onButtonPressed,)
         ],
       ),
     );

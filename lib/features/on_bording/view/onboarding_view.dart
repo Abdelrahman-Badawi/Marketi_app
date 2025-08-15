@@ -5,8 +5,8 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:go_router/go_router.dart';
 import 'package:marketi_app/core/routing/app_route.dart';
 import 'package:marketi_app/core/theme/app_colors.dart';
-import '../view_model/onboarding_cubit.dart';
-import '../view_model/onboarding_state.dart';
+import '../view_model/cubit/onboarding_cubit.dart';
+import '../view_model/cubit/onboarding_state.dart';
 
 class OnboardingView extends StatelessWidget {
   const OnboardingView({Key? key}) : super(key: key);

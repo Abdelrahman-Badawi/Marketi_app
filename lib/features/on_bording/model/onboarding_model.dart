@@ -11,3 +11,5 @@ class OnboardingModel {
     required this.buttonText,
   });
 }
+
+

@@ -1,4 +1,4 @@
-import '../model/onboarding_model.dart';
+import '../../model/onboarding_model.dart';
 
 class OnboardingState {
   final int currentPage;
@@ -19,3 +19,4 @@ class OnboardingState {
     );
   }
 }
+
