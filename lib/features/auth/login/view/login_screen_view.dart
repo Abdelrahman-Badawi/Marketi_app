@@ -6,6 +6,7 @@ import 'package:go_router/go_router.dart';
 import 'package:marketi_app/core/routing/app_route.dart';
 import 'package:marketi_app/core/theme/app_assets.dart';
 import 'package:marketi_app/core/theme/app_colors.dart';
+import 'package:marketi_app/core/theme/app_styles.dart';
 import 'package:marketi_app/core/utils/animated_snack_dialog.dart';
 import 'package:marketi_app/core/widgets/loading_widgets.dart';
 import 'package:marketi_app/core/widgets/primary_button_widgets.dart';
@@ -15,7 +16,7 @@ import 'package:marketi_app/features/auth/login/cubit/login_state.dart';
 import 'package:marketi_app/features/auth/widgets/custome_text_field.dart';
 
 class LoginScreen extends StatefulWidget {
-  LoginScreen({super.key});
+  const LoginScreen({super.key});
 
   @override
   State<LoginScreen> createState() => _LoginScreenState();
@@ -29,6 +30,7 @@ class _LoginScreenState extends State<LoginScreen> {
   late TextEditingController passwordController;
 
   bool isPressed = false;
+  bool isChecked = false;
   @override
   void initState() {
     super.initState();
@@ -121,7 +123,52 @@ class _LoginScreenState extends State<LoginScreen> {
                         textInputType: TextInputType.visiblePassword,
                         hintText: 'password',
                       ),
-                      HeightSpace(44),
+                      HeightSpace(6),
+                      Row(
+                        mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                        children: [
+                          Row(
+                            children: [
+                              SizedBox(
+                                width: 20.w,
+                                height: 20.h,
+                                child: Checkbox(
+                                  activeColor: AppColors.primaryColor,
+                                  side: BorderSide(
+                                    color: AppColors.primaryColor,
+                                  ),
+                                  value: isChecked,
+                                  onChanged: (value) {
+                                    setState(() {
+                                      isChecked = value!;
+                                    });
+                                  },
+                                ),
+                              ),
+                              WidthSpace(2),
+                              Text(
+                                'Remember Me',
+                                style: AppStyles.heint12Regular400.copyWith(
+                                  color: Color(0xff51526C),
+                                ),
+                              ),
+                            ],
+                          ),
+                          GestureDetector(
+                            onTap: () {
+                              GoRouter.of(
+                                context,
+                              ).pushReplacement(AppRoute.forgotPasswordScreen);
+                            },
+                            child: Text(
+                              'Forgot Password',
+                              style: AppStyles.forgot500Medium12,
+                            ),
+                          ),
+                        ],
+                      ),
+
+                      HeightSpace(20),
                       PrimaryButtonWidgets(
                         buttonText: 'Log In',
                         onPressed: () {
@@ -132,6 +179,32 @@ class _LoginScreenState extends State<LoginScreen> {
                             );
                           }
                         },
+                      ),
+                      HeightSpace(12),
+                      InkWell(
+                        onTap: () {
+                          GoRouter.of(
+                            context,
+                          ).pushNamed(AppRoute.registerScreen);
+                        },
+                        child: Row(
+                          crossAxisAlignment: CrossAxisAlignment.center,
+                          mainAxisAlignment: MainAxisAlignment.center,
+                          children: [
+                            Text(
+                              'Are you new in Marketi ',
+                              style: AppStyles.heint12Regular400.copyWith(
+                                color: Color(0xff51526C),
+                              ),
+                            ),
+                            Text(
+                              'Register?',
+                              style: AppStyles.heint12Regular400.copyWith(
+                                color: AppColors.primaryColor,
+                              ),
+                            ),
+                          ],
+                        ),
                       ),
                     ],
                   ),

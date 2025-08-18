@@ -8,6 +8,7 @@ class AppColors {
   static const Color colorOnBordingScreen = Color(0xff001640);
   static const Color colorDotsIndcator=Color(0xffB2CCFF);
   static const Color colorHeintText=Color(0xff929BAB);
+    static const Color greyColor = Color(0xff9CA4AB);
   
  
 }

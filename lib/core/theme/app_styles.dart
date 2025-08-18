@@ -20,9 +20,19 @@ class AppStyles {
     fontWeight: FontWeight.w500,
     color: AppColors.colorOnBordingScreen,
   );
-   static TextStyle heint12Regular400 = GoogleFonts.poppins(
+  static TextStyle heint12Regular400 = GoogleFonts.poppins(
     fontSize: 12.sp,
     fontWeight: FontWeight.w400,
     color: AppColors.colorHeintText,
+  );
+  static TextStyle forgot500Medium12 = GoogleFonts.poppins(
+    fontSize: 12.sp,
+    fontWeight: FontWeight.w500,
+    color: AppColors.primaryColor,
+  );
+  static TextStyle black500Medium12 = GoogleFonts.poppins(
+    fontSize: 12.sp,
+    fontWeight: FontWeight.w500,
+    color: AppColors.colorOnBordingScreen
   );
 }

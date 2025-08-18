@@ -9,7 +9,7 @@ import '../view_model/cubit/onboarding_cubit.dart';
 import '../view_model/cubit/onboarding_state.dart';
 
 class OnboardingView extends StatelessWidget {
-  const OnboardingView({Key? key}) : super(key: key);
+  const OnboardingView({super.key});
 
   @override
   Widget build(BuildContext context) {

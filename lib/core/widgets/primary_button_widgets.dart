@@ -1,4 +1,3 @@
-
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:marketi_app/core/theme/app_colors.dart';
@@ -38,7 +37,7 @@ class PrimaryButtonWidgets extends StatelessWidget {
       style: ElevatedButton.styleFrom(
         backgroundColor: buttonColor ?? AppColors.primaryColor,
         shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(borderRadius ?? 8.r),
+          borderRadius: BorderRadius.circular(borderRadius ?? 16.r),
         ),
         fixedSize: Size(width ?? 331.w, height ?? 56.h),
       ),

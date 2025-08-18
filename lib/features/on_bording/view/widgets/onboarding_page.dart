@@ -8,10 +8,10 @@ class OnboardingPage extends StatelessWidget {
   final VoidCallback onButtonPressed;
 
   const OnboardingPage({
-    Key? key,
+    super.key,
     required this.model,
     required this.onButtonPressed,
-  }) : super(key: key);
+  });
 
   @override
   Widget build(BuildContext context) {

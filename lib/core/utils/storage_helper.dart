@@ -3,6 +3,7 @@ import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 class StorageHelper {
   final storage = FlutterSecureStorage(
     aOptions: AndroidOptions(encryptedSharedPreferences: true),
+    iOptions: IOSOptions(accessibility: KeychainAccessibility.first_unlock),
   );
   Future saveToken(String token) async {
     await storage.write(key: 'token', value: token);
@@ -14,5 +15,9 @@ class StorageHelper {
 
   Future removeToken() async {
     await storage.delete(key: 'token');
+  }
+
+  Future clearAll() async {
+    await storage.deleteAll();
   }
 }

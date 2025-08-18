@@ -5,4 +5,13 @@ class AppAssets {
   static const String onBordingImage3 = 'assets/images/onBoardingImage3.png';
   static const String skipButton = 'assets/images/skip_button.png';
   static const String loadingLottie = 'assets/lottie/loading.json';
+  static const String backIconButton = 'assets/images/Back_Icon.png';
+  static const String forgotPasswordImage =
+      'assets/images/forgot_Password_With_Email.png';
+  static const String verificationCodeWithEmail =
+      'assets/images/verification_Code_With_Email.png';
+  static const String createNewPassword =
+      'assets/images/create_New_Password.png';
+  static const String congratulationsPassword =
+      'assets/images/congratulations_password.png';
 }
