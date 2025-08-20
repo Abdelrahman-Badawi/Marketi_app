@@ -2,9 +2,9 @@ import 'package:dartz/dartz.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:marketi_app/core/utils/service_locator.dart';
 import 'package:marketi_app/core/utils/storage_helper.dart';
-import 'package:marketi_app/features/auth/login/cubit/login_state.dart';
-import 'package:marketi_app/features/auth/login/models/login_response_model.dart';
-import 'package:marketi_app/features/auth/login/repo/login_repo.dart';
+import 'package:marketi_app/features/auth/login/presentation/cubit/login_state.dart';
+import 'package:marketi_app/features/auth/login/data/models/login_response_model.dart';
+import 'package:marketi_app/features/auth/login/data/repo/login_repo.dart';
 
 class LoginCubit extends Cubit<LoginState> {
   LoginCubit(this._loginRepo) : super(LoginInitialState());

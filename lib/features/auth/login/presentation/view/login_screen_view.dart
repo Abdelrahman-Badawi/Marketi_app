@@ -11,8 +11,8 @@ import 'package:marketi_app/core/utils/animated_snack_dialog.dart';
 import 'package:marketi_app/core/widgets/loading_widgets.dart';
 import 'package:marketi_app/core/widgets/primary_button_widgets.dart';
 import 'package:marketi_app/core/widgets/spacing_widgets.dart';
-import 'package:marketi_app/features/auth/login/cubit/login_cubit.dart';
-import 'package:marketi_app/features/auth/login/cubit/login_state.dart';
+import 'package:marketi_app/features/auth/login/presentation/cubit/login_cubit.dart';
+import 'package:marketi_app/features/auth/login/presentation/cubit/login_state.dart';
 import 'package:marketi_app/features/auth/widgets/custome_text_field.dart';
 
 class LoginScreen extends StatefulWidget {

@@ -12,8 +12,8 @@ import 'package:marketi_app/core/widgets/custome_back_icon_button_widget.dart';
 import 'package:marketi_app/core/widgets/loading_widgets.dart';
 import 'package:marketi_app/core/widgets/primary_button_widgets.dart';
 import 'package:marketi_app/core/widgets/spacing_widgets.dart';
-import 'package:marketi_app/features/auth/register/cubit/register_cubit.dart';
-import 'package:marketi_app/features/auth/register/cubit/register_state.dart';
+import 'package:marketi_app/features/auth/register/presentation/cubit/register_cubit.dart';
+import 'package:marketi_app/features/auth/register/presentation/cubit/register_state.dart';
 import 'package:marketi_app/features/auth/widgets/custome_text_field.dart';
 
 class RegisterScreenView extends StatefulWidget {

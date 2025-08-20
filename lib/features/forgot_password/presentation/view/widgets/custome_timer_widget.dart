@@ -23,14 +23,17 @@ class _OtpTimerWidgetState extends State<OtpTimerWidget> {
     _start = 60;
     _timer?.cancel();
     _timer = Timer.periodic(const Duration(seconds: 1), (timer) {
-      if (_start == 0) {
-        timer.cancel();
-      } else {
-        setState(() {
-          _start--;
-        });
-      }
-    });
+  if (_start == 0) {
+    timer.cancel();
+  } else {
+    if (mounted) {
+      setState(() {
+        _start--;
+      });
+    }
+  }
+});
+
   }
 
   @override

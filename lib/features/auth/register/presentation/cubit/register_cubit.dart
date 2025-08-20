@@ -1,8 +1,8 @@
 import 'package:dartz/dartz.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:marketi_app/features/auth/register/cubit/register_state.dart';
-import 'package:marketi_app/features/auth/register/models/register_response_model.dart';
-import 'package:marketi_app/features/auth/register/repo/register_repo.dart';
+import 'package:marketi_app/features/auth/register/presentation/cubit/register_state.dart';
+import 'package:marketi_app/features/auth/register/data/models/register_response_model.dart';
+import 'package:marketi_app/features/auth/register/data/repo/register_repo.dart';
 
 class RegisterCubit extends Cubit<RegisterState> {
   RegisterCubit(this._registerRepo) : super(RegisterInitialState());

@@ -2,7 +2,7 @@ import 'package:dartz/dartz.dart';
 import 'package:dio/dio.dart';
 import 'package:marketi_app/core/networking/api_endpoint.dart';
 import 'package:marketi_app/core/networking/dio_helper.dart';
-import 'package:marketi_app/features/auth/register/models/register_response_model.dart';
+import 'package:marketi_app/features/auth/register/data/models/register_response_model.dart';
 
 class RegisterRepo {
   final DioHelper _dioHelper;

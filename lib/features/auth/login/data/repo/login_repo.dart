@@ -4,7 +4,7 @@ import 'package:marketi_app/core/networking/api_endpoint.dart';
 import 'package:marketi_app/core/networking/dio_helper.dart';
 import 'package:marketi_app/core/utils/service_locator.dart';
 import 'package:marketi_app/core/utils/storage_helper.dart';
-import 'package:marketi_app/features/auth/login/models/login_response_model.dart';
+import 'package:marketi_app/features/auth/login/data/models/login_response_model.dart';
 
 class LoginRepo {
   final DioHelper _dioHelper;
