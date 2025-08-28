@@ -33,6 +33,11 @@ class AppStyles {
   static TextStyle black500Medium12 = GoogleFonts.poppins(
     fontSize: 12.sp,
     fontWeight: FontWeight.w500,
-    color: AppColors.colorOnBordingScreen
+    color: AppColors.colorOnBordingScreen,
+  );
+  static TextStyle black600SemiBold20 = GoogleFonts.poppins(
+    fontSize: 20.sp,
+    fontWeight: FontWeight.w600,
+    color: AppColors.colorOnBordingScreen,
   );
 }

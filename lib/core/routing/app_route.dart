@@ -8,4 +8,9 @@ class AppRoute {
   static const String verificationCodeWithEmail = '/verificationCodeWithEmail';
   static const String createNewPassword = '/createNewPassword';
   static const String congratulationsPassword = '/congratulationsPassword';
+  static const String allCategories = '/allCategories';
+  static const String allBrands = '/allBrands';
+  static const String spaceificCategory = '/spaceificCategory';
+  static const String searchPage = '/searchPage';
+  static const String searchResultPage = '/searchResultPage';
 }

@@ -61,7 +61,7 @@ class _RegisterScreenViewState extends State<RegisterScreenView> {
                 message: state.message,
                 type: AnimatedSnackBarType.success,
               );
-              context.pushReplacementNamed(AppRoute.mainScreen);
+              context.pushReplacementNamed(AppRoute.loginScreen);
             }
           },
           builder: (context, state) {
@@ -85,7 +85,9 @@ class _RegisterScreenViewState extends State<RegisterScreenView> {
                             onTap: () {
                               GoRouter.of(context).pop();
                             },
-                            child: CustomeBackIconButtonWidget(),
+                            child: CustomeBackIconButtonWidget(onTap: () {
+                          GoRouter.of(context).pop();
+                        }),
                           ),
                           WidthSpace(28),
                           Image.asset(

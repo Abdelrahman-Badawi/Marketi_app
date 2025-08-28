@@ -14,4 +14,13 @@ class AppAssets {
       'assets/images/create_New_Password.png';
   static const String congratulationsPassword =
       'assets/images/congratulations_password.png';
+  static const String topBanner = 'assets/images/banner.png';
+  static const String iphoneImage = 'assets/images/iPhone_11_Pro.png';
+}
+
+class AppIcons {
+  static const String homeIcon = 'assets/icons/Home_Icon.svg';
+  static const String cartIcon = 'assets/icons/Cart_Icon.svg';
+  static const String favoriteIcon = 'assets/icons/favorite.svg';
+  static const String menueIcon = 'assets/icons/menue.svg';
 }

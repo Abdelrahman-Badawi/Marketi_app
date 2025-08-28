@@ -5,17 +5,21 @@ import 'package:marketi_app/core/theme/app_styles.dart';
 import 'package:marketi_app/core/widgets/spacing_widgets.dart';
 
 class CustomeBackIconButtonWidget extends StatelessWidget {
-  const CustomeBackIconButtonWidget({super.key,this.title});
+  const CustomeBackIconButtonWidget({super.key, this.title,required this.onTap});
   final String? title;
+  final void Function()? onTap;
   @override
   Widget build(BuildContext context) {
-    return Row(
-      mainAxisAlignment: MainAxisAlignment.start,
-      children: [
-        Image.asset(AppAssets.backIconButton, width: 48.w, height: 48.h),
-        WidthSpace(8),
-        Text(title??'',style: AppStyles.primaryheadlineTitle,),
-      ],
+    return GestureDetector(
+      onTap: onTap,
+      child: Row(
+        mainAxisAlignment: MainAxisAlignment.start,
+        children: [
+          Image.asset(AppAssets.backIconButton, width: 48.w, height: 48.h),
+          WidthSpace(8),
+          Text(title ?? '', style: AppStyles.primaryheadlineTitle),
+        ],
+      ),
     );
   }
 }

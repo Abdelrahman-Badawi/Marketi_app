@@ -19,7 +19,9 @@ class PasswordUpdated extends StatelessWidget {
           padding: EdgeInsets.symmetric(horizontal: 20.w, vertical: 11.h),
           child: Column(
             children: [
-              CustomeBackIconButtonWidget(),
+              CustomeBackIconButtonWidget(onTap: () {
+                          GoRouter.of(context).pop();
+                        }),
               HeightSpace(44),
               Center(
                 child: Image.asset(

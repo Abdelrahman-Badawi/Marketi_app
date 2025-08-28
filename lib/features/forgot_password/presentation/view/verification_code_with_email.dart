@@ -30,7 +30,7 @@ class VerificationCodeWithEmail extends StatefulWidget {
 
 class _VerificationCodeWithEmailState extends State<VerificationCodeWithEmail> {
   final formKey = GlobalKey<FormState>();
-  final TextEditingController pinCodeVerifiyController=TextEditingController();
+  late TextEditingController pinCodeVerifiyController;
 //  late StreamController<ErrorAnimationType> errorController;
 final pinCodeController = TextEditingController();
 
@@ -38,13 +38,13 @@ final pinCodeController = TextEditingController();
   void initState() {
     super.initState();
    // 
-   //pinCodeVerifiyController = TextEditingController();
+   pinCodeVerifiyController = TextEditingController();
   //  errorController = StreamController<ErrorAnimationType>();
   }
 
   @override
   void dispose() {
-  //  pinCodeVerifiyController.dispose();
+    pinCodeVerifiyController.dispose();
   //  errorController.close();
     super.dispose();
   }
@@ -89,7 +89,9 @@ final pinCodeController = TextEditingController();
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      CustomeBackIconButtonWidget(title: 'Verification Code'),
+                      CustomeBackIconButtonWidget(title: 'Verification Code',onTap: () {
+                          GoRouter.of(context).pop();
+                        }),
                       HeightSpace(44),
                       Center(
                         child: Image.asset(

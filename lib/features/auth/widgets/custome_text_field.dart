@@ -16,6 +16,11 @@ class CustomeTextField extends StatelessWidget {
     this.validator,
     required this.textInputAction,
     required this.textInputType,
+    this.color,
+    this.enabled,
+    this.readOnly,
+    this.onFieldSubmitted,
+    this.onTap
   });
 
   final String? hintText;
@@ -28,15 +33,25 @@ class CustomeTextField extends StatelessWidget {
   final String? Function(String?)? validator;
   final TextInputType textInputType;
   final TextInputAction textInputAction;
+  final Color? color;
+  final bool? enabled;
+  final bool? readOnly;
+  final void Function(String)? onFieldSubmitted;
+final VoidCallback? onTap;
   @override
   Widget build(BuildContext context) {
     return TextFormField(
+      onFieldSubmitted: onFieldSubmitted,
+onTap: onTap,
+
+      enabled: enabled ?? true,
+      readOnly: readOnly ?? false,
       controller: controller,
       textInputAction: textInputAction,
       validator: validator,
       obscureText: isPassword ?? false,
-      cursorColor: AppColors.primaryColor,
-      autofocus: true,
+      cursorColor: color ?? AppColors.primaryColor,
+      autofocus: false,
       decoration: InputDecoration(
         hintText: hintText ?? '',
         hintStyle: AppStyles.heint12Regular400,
@@ -56,6 +71,11 @@ class CustomeTextField extends StatelessWidget {
           borderRadius: BorderRadius.circular(8.r),
           borderSide: BorderSide(color: Colors.redAccent, width: 1),
         ),
+        disabledBorder: OutlineInputBorder(
+          borderRadius: BorderRadius.circular(8.r),
+          borderSide: BorderSide(color: AppColors.primaryColor, width: 1),
+        ),
+
         filled: true,
         fillColor: AppColors.whiteColor,
         suffixIcon: suffixIcon,

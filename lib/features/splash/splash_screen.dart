@@ -3,6 +3,7 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:go_router/go_router.dart';
 import 'package:marketi_app/core/routing/app_route.dart';
 import 'package:marketi_app/core/theme/app_assets.dart';
+import 'package:marketi_app/core/utils/storage_helper.dart';
 
 class SplashScreen extends StatefulWidget {
   const SplashScreen({super.key});
@@ -36,9 +37,16 @@ class _SplashScreenState extends State<SplashScreen>
   }
 
   waitAnimationAndNavigate() async {
-    await Future.delayed(Duration(seconds: 3));
-    GoRouter.of(context).pushNamed(AppRoute.onBordingScreen);
+  await Future.delayed(Duration(seconds: 3));
+
+  final token = await StorageHelper().getToken();
+
+  if (token != null && token.isNotEmpty) {
+    GoRouter.of(context).goNamed(AppRoute.mainScreen);
+  } else {
+    GoRouter.of(context).goNamed(AppRoute.onBordingScreen);
   }
+}
 
   @override
   Widget build(BuildContext context) {

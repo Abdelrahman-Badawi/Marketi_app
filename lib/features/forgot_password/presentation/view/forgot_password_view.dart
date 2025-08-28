@@ -74,7 +74,12 @@ class _ForgotPasswordViewState extends State<ForgotPasswordView> {
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      CustomeBackIconButtonWidget(title: 'Forgot Password'),
+                      CustomeBackIconButtonWidget(
+                        title: 'Forgot Password',
+                        onTap: () {
+                          GoRouter.of(context).pop();
+                        },
+                      ),
                       HeightSpace(44),
                       Center(
                         child: Image.asset(
